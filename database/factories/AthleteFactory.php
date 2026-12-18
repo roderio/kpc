@@ -2,7 +2,6 @@
 
 namespace Database\Factories;
 
-use App\Models\Athlete;
 use App\Models\Sport;
 use Illuminate\Database\Eloquent\Factories\Factory;
 

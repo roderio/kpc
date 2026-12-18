@@ -9,22 +9,20 @@ return new class extends Migration
     /**
      * Run the migrations.
      */
+    public function up(): void
+    {
+        Schema::create('athletes', function (Blueprint $table) {
+            $table->id();
 
-public function up(): void
-{
-    Schema::create('athletes', function (Blueprint $table) {
-        $table->id();
+            $table->foreignId('sport_id')->constrained()->cascadeOnDelete();
 
-        $table->foreignId('sport_id')->constrained()->cascadeOnDelete();
+            $table->json('name');
+            $table->json('bio')->nullable();
+            $table->string('image')->nullable();
 
-        $table->json('name');
-        $table->json('bio')->nullable();
-        $table->string('image')->nullable();
-
-        $table->timestamps();
-    });
-}
-
+            $table->timestamps();
+        });
+    }
 
     /**
      * Reverse the migrations.

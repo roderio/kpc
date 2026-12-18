@@ -9,19 +9,18 @@ return new class extends Migration
     /**
      * Run the migrations.
      */
-
-public function up(): void
-{
-    Schema::create('events', function (Blueprint $table) {
-        $table->id();
-        $table->json('title');
-        $table->json('location');
-        $table->dateTime('starts_at');
-        $table->dateTime('ends_at')->nullable();
-        $table->string('status')->default('upcoming');
-        $table->timestamps();
-    });
-}
+    public function up(): void
+    {
+        Schema::create('events', function (Blueprint $table) {
+            $table->id();
+            $table->json('title');
+            $table->json('location');
+            $table->dateTime('starts_at');
+            $table->dateTime('ends_at')->nullable();
+            $table->string('status')->default('upcoming');
+            $table->timestamps();
+        });
+    }
 
     /**
      * Reverse the migrations.

@@ -9,20 +9,18 @@ return new class extends Migration
     /**
      * Run the migrations.
      */
+    public function up(): void
+    {
+        Schema::create('athlete_event', function (Blueprint $table) {
+            $table->foreignId('athlete_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('event_id')->constrained()->cascadeOnDelete();
 
-public function up(): void
-{
-    Schema::create('athlete_event', function (Blueprint $table) {
-        $table->foreignId('athlete_id')->constrained()->cascadeOnDelete();
-        $table->foreignId('event_id')->constrained()->cascadeOnDelete();
+            $table->string('position')->nullable();
+            $table->string('medal')->nullable();
 
-        $table->string('position')->nullable();
-        $table->string('medal')->nullable();
-
-        $table->primary(['athlete_id', 'event_id']);
-    });
-}
-
+            $table->primary(['athlete_id', 'event_id']);
+        });
+    }
 
     /**
      * Reverse the migrations.

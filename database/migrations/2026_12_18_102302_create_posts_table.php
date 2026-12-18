@@ -9,26 +9,24 @@ return new class extends Migration
     /**
      * Run the migrations.
      */
+    public function up(): void
+    {
+        Schema::create('posts', function (Blueprint $table) {
+            $table->id();
 
-public function up(): void
-{
-    Schema::create('posts', function (Blueprint $table) {
-        $table->id();
+            $table->foreignId('user_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('category_id')->constrained()->cascadeOnDelete();
 
-        $table->foreignId('user_id')->constrained()->cascadeOnDelete();
-        $table->foreignId('category_id')->constrained()->cascadeOnDelete();
+            $table->json('title');
+            $table->json('body');
+            $table->string('cover_image')->nullable();
+            $table->json('image_alt')->nullable();
 
-        $table->json('title');
-        $table->json('body');
-        $table->string('cover_image')->nullable();
-        $table->json('image_alt')->nullable();
+            $table->dateTime('published_at')->nullable();
 
-        $table->dateTime('published_at')->nullable();
-
-        $table->timestamps();
-    });
-}
-
+            $table->timestamps();
+        });
+    }
 
     /**
      * Reverse the migrations.
