@@ -8,6 +8,9 @@ use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 
 class Post extends Model
 {
+    /** @use HasFactory<UserFactory> */
+    use HasFactory,
+    
     protected $fillable = [
         'user_id',
         'category_id',
