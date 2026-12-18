@@ -5,6 +5,9 @@ namespace Database\Factories;
 use App\Models\Sport;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
+/**
+ * @extends Factory<Athlete>
+ */
 class AthleteFactory extends Factory
 {
     public function definition(): array
