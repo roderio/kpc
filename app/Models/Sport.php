@@ -28,6 +28,9 @@ class Sport extends Model
         ];
     }
 
+    /**
+     * @return HasMany<Athlete, $this>
+     */
     public function athletes(): HasMany
     {
         return $this->hasMany(Athlete::class);

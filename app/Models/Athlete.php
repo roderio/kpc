@@ -33,11 +33,17 @@ class Athlete extends Model
         ];
     }
 
+    /**
+     * @return BelongsTo<Sport, $this>
+     */
     public function sport(): BelongsTo
     {
         return $this->belongsTo(Sport::class);
     }
 
+    /**
+     * @return BelongsToMany<Event, $this>
+     */
     public function events(): BelongsToMany
     {
         return $this->belongsToMany(Event::class)

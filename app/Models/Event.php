@@ -32,6 +32,9 @@ class Event extends Model
         ];
     }
 
+    /**
+     * @return BelongsToMany<Athlete, $this>
+     */
     public function athletes(): BelongsToMany
     {
         return $this->belongsToMany(Athlete::class)
