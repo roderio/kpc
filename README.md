@@ -6,6 +6,7 @@
 news, events and results.
 
 **Findings**
+
 - Users: 1–2 staff post content; they are comfortable with computers.
 - Language: mostly Sorani Kurdish (RTL); English and Arabic secondary.
 - Content: news, events, competition results.

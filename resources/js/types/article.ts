@@ -4,5 +4,5 @@ export type article = {
     status: 'draft' | 'pending' | 'published';
     author: string;
     views: number;
-    published_at: string|null;
+    published_at: string | null;
 };
