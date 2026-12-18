@@ -2,6 +2,7 @@
 
 namespace Database\Factories;
 
+use App\Models\Athlete;
 use App\Models\Sport;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
@@ -10,6 +11,11 @@ use Illuminate\Database\Eloquent\Factories\Factory;
  */
 class AthleteFactory extends Factory
 {
+    /**
+     * Define the model's default state.
+     *
+     * @return array<string, mixed>
+     */
     public function definition(): array
     {
         return [
@@ -24,7 +30,7 @@ class AthleteFactory extends Factory
                 'ar' => '',
                 'ckb' => '',
             ],
-            'image' => null,
+            'photo' => null,
         ];
     }
 }

@@ -2,6 +2,7 @@
 
 namespace Database\Factories;
 
+use App\Models\Category;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**
@@ -9,6 +10,11 @@ use Illuminate\Database\Eloquent\Factories\Factory;
  */
 class CategoryFactory extends Factory
 {
+    /**
+     * Define the model's default state.
+     *
+     * @return array<string, mixed>
+     */
     public function definition(): array
     {
         $name = fake()->word();
@@ -19,7 +25,6 @@ class CategoryFactory extends Factory
                 'ar' => '',
                 'ckb' => '',
             ],
-            'slug' => fake()->unique()->slug(),
         ];
     }
 }

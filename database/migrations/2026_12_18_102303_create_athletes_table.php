@@ -18,7 +18,7 @@ return new class extends Migration
 
             $table->json('name');
             $table->json('bio')->nullable();
-            $table->string('image')->nullable();
+            $table->text('photo')->nullable();
 
             $table->timestamps();
         });

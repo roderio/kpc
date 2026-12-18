@@ -14,7 +14,6 @@ return new class extends Migration
         Schema::create('sports', function (Blueprint $table) {
             $table->id();
             $table->json('name');
-            $table->string('slug')->unique();
             $table->timestamps();
         });
     }

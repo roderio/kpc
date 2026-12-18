@@ -15,8 +15,8 @@ return new class extends Migration
             $table->foreignId('athlete_id')->constrained()->cascadeOnDelete();
             $table->foreignId('event_id')->constrained()->cascadeOnDelete();
 
-            $table->string('position')->nullable();
-            $table->string('medal')->nullable();
+            $table->integer('position')->nullable();
+            $table->enum('medal', ['gold', 'silver', 'bronze'])->nullable();
 
             $table->primary(['athlete_id', 'event_id']);
         });

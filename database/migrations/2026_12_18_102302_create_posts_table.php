@@ -19,7 +19,8 @@ return new class extends Migration
 
             $table->json('title');
             $table->json('body');
-            $table->string('cover_image')->nullable();
+            $table->enum('status', ['draft', 'pending', 'published'])->default('draft');
+            $table->text('image')->nullable();
             $table->json('image_alt')->nullable();
 
             $table->dateTime('published_at')->nullable();

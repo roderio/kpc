@@ -2,19 +2,25 @@
 
 namespace App\Models;
 
+use Database\Factories\SportFactory;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Sport extends Model
 {
-    /** @use HasFactory<UserFactory> */
-    use HasFactory,
-    
+    /** @use HasFactory<SportFactory> */
+    use HasFactory;
+
     protected $fillable = [
         'name',
-        'slug',
     ];
 
+    /**
+     * Get the attributes that should be cast.
+     *
+     * @return array<string, string>
+     */
     protected function casts(): array
     {
         return [
