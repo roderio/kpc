@@ -7,6 +7,9 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Sport extends Model
 {
+    /** @use HasFactory<UserFactory> */
+    use HasFactory,
+    
     protected $fillable = [
         'name',
         'slug',
