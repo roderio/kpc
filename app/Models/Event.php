@@ -7,6 +7,9 @@ use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 
 class Event extends Model
 {
+    /** @use HasFactory<UserFactory> */
+    use HasFactory,
+    
     protected $fillable = [
         'title',
         'location',
