@@ -31,6 +31,16 @@ class User extends Authenticatable implements MustVerifyEmail, PasskeyUser
     }
 
     /**
+     * Determine whether the user has one of the given roles.
+     *
+     * @param  array<array-key, string>  $roles
+     */
+    public function hasAnyRole(array $roles): bool
+    {
+        return in_array($this->role, $roles, true);
+    }
+
+    /**
      * @return HasMany<Post, $this>
      */
     public function posts(): HasMany
