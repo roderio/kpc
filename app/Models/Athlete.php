@@ -8,6 +8,9 @@ use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 
 class Athlete extends Model
 {
+    /** @use HasFactory<UserFactory> */
+    use HasFactory,
+    
     protected $fillable = [
         'sport_id',
         'name',
