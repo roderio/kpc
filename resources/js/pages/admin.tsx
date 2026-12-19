@@ -1,5 +1,5 @@
 import { Head } from '@inertiajs/react';
-import { admin } from '@/routes';
+import { index } from '@/routes/admin';
 
 export default function Admin() {
     return (
@@ -13,7 +13,7 @@ Admin.layout = {
     breadcrumbs: [
         {
             title: 'Admin',
-            href: admin(),
+            href: index(),
         },
     ],
 };
