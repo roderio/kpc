@@ -22,9 +22,9 @@ To start over with fresh demo data: `php artisan migrate:fresh --seed`.
 
 ## Demo accounts
 
-| Role   | Email             | Password | Access                                                   |
-| ------ | ----------------- | -------- | -------------------------------------------------------- |
-| Admin  | `admin@kpc.test`  | `12345`  | Everything, including `/admin`; can edit any post        |
+| Role   | Email             | Password | Access                                                                      |
+| ------ | ----------------- | -------- | --------------------------------------------------------------------------- |
+| Admin  | `admin@kpc.test`  | `12345`  | Everything, including `/admin`; can edit any post                           |
 | Editor | `editor@kpc.test` | `12345`  | Dashboard and articles; can edit only their own posts; gets 403 on `/admin` |
 
 These accounts are for local development only.
