@@ -7,7 +7,7 @@ Built as a proposal for KPC; not yet in official use.
 
 ## Setup
 
-Requirements: PHP 8.4, Composer, Node.js, MySQL.
+Requirements: PHP 8.3+, Composer, Node.js, MySQL.
 
 ```bash
 composer install
@@ -49,6 +49,25 @@ These accounts are for local development only.
 
 New accounts get the editor role by default.
 
+## Tech stack
+
+- Laravel 13 (PHP 8.3+), MySQL
+- React + TypeScript via Inertia (Laravel React starter kit)
+- Tailwind CSS, shadcn/ui
+- Pest for tests, PHPStan and Pint for code quality
+
+## Running tests and checks
+
+```bash
+php artisan test          # tests only
+composer ci:check         # everything CI runs: formatting, types, PHPStan, Pint, tests
+```
+
+## AI use
+
+All AI use is logged in [`docs/AI_LOG.md`](docs/AI_LOG.md): the ERD critique,
+code reviews, the cases where AI was wrong, and which tools we used.
+
 ## Database (ERD)
 
 ![ERD](docs/KPC_DB_ERD.png)
@@ -75,9 +94,9 @@ news, events and results.
 
 | Feature                                     | Built by     |
 | ------------------------------------------- | ------------ |
-| Client interview notes                      | Starkster    |
-| ERD                                         | roderio      |
-| Database models and migrations              | Bionicdragon |
-| Model factories                             | Starkster    |
-| Demo data seeder                            | roderio      |
-| Role middleware and post policy, with tests | roderio      |
+| Client interview notes                      | Mahmood Dler |
+| ERD                                         | Mahmood Dler |
+| Database models and migrations              | Ali Ary      |
+| Model factories                             | Ali Ary      |
+| Demo data seeder                            | Mahmood Dler |
+| Role middleware and post policy, with tests | Mahmood Dler |
